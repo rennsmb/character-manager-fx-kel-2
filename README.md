@@ -93,4 +93,4 @@ Berdasarkan 10 skenario pengujian, seluruh fitur validasi input, penambahan kara
 Kelompok 2 beranggotakan 3 orang sehingga tidak ada perangkapan peran. Setiap anggota mengerjakan bagiannya secara terpisah sesuai arsitektur MVC:namun kelopok ini hanya 1 orang yang bekerja.
 
 ## Analisis Individu (Google Docs, Bagian E di AP22)
-- [Louren kristin br brahmana]: https://docs.google.com/document/d/1Rvc5QG-64z1x1LMg6mDkZBG_jxJuJ1gd/edit?usp=drive_link&ouid=112205440563882970961&rtpof=true&sd=true
+- [Louren kristin br brahmana]:  (https://docs.google.com/document/d/1Rvc5QG-64z1x1LMg6mDkZBG_jxJuJ1gd/edit?usp=drive_link&ouid=112205440563882970961&rtpof=true&sd=true)

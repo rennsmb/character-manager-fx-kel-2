@@ -62,7 +62,6 @@ View (klik Simpan) -> Controller.handleSave() -> Model.addCharacter()
 ![Aplikasi kosong](image.png)
 ![Aplikasi berisi data](image-1.png)
 ![Pesan error validasi](image-2.png)
-![Scene Builder](docs/04-scene-builder.png)
 
 ## Bukti Model Bersih
 Perintah: grep -rn "javafx\|javax.swing" src/main/java/com/unpri/charactermanager/model
@@ -90,17 +89,8 @@ Hasil: (kosong)
 Berdasarkan 10 skenario pengujian, seluruh fitur validasi input, penambahan karakter, dan filter MAGE berjalan sesuai dengan hasil yang diharapkan.
 
 
-## Kolaborasi Git
-- Merge strategy: [Squash and merge / Merge commit]
-- Pull Request yang sudah merged:
-  - [PR #1 judul](url)
-  - [PR #2 judul](url)
-  - [PR #3 judul](url)
-
 ## Pembagian Kerja (jika kelompok 2 orang, tulis perangkapan peran)
 Kelompok 2 beranggotakan 3 orang sehingga tidak ada perangkapan peran. Setiap anggota mengerjakan bagiannya secara terpisah sesuai arsitektur MVC:namun kelopok ini hanya 1 orang yang bekerja.
 
 ## Analisis Individu (Google Docs, Bagian E di AP22)
-- [Nama 1]: [link]
-- [Nama 2]: [link]
-- [Nama 3]: [link]
+- [Louren kristin br brahmana]: https://docs.google.com/document/d/1Rvc5QG-64z1x1LMg6mDkZBG_jxJuJ1gd/edit?usp=drive_link&ouid=112205440563882970961&rtpof=true&sd=true

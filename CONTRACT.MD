@@ -9,25 +9,14 @@ Package: com.unpri.charactermanager.model
 |                  | jika nama kosong / type null / level di luar 1-99        |
 |                  | getName(), getType(), getLevel(), getHitPoints(),        |
 |                  | getAttackPower()                                         |
-| CharacterType    | enum (sama persis dengan v0.6)                           |
-| CharacterManager | boolean addCharacter(Character)  (false jika duplikat)   |
-|                  | ArrayList getAllCharacters()  (salinan)       |
+| CharacterType    | values() (WARRIOR, MAGE, ARCHER, HEALER)                 |
+| CharacterManager | addCharacter(Character)                                  |
+|                  | ArrayList getAllCharacters()                             |
 |                  | int getTotalCharacters()                                 |
-|                  | boolean isNameTaken(String)                              |
-|                  | double getAverageLevel()  (0 bila kosong)                |
+|                  | isNameTaken                                              |
+|                  | getAverageLevel()                                        |
 
-Kebutuhan Controller -> method Model (hanya ini yang dipakai):
-| Kebutuhan                    | Method                              |
-|------------------------------|-------------------------------------|
-| Tolak nama dobel             | isNameTaken(name)                   |
-| Buat karakter dari input     | new Character(name, type, level)    |
-| Simpan                       | addCharacter(c)                     |
-| Gambar kartu                 | getAllCharacters() + getter Character |
-| Bar status: jumlah           | getTotalCharacters()                |
-| Bar status: rata-rata level  | getAverageLevel()                   |
 
-Aturan: model TIDAK mengimpor javafx.* maupun javax.swing.*.
-Model v0.6 tidak diubah, kecuali menambah getAverageLevel() bila belum ada.
 
 ## 2. View / FXML (milik: [LOUREN KRISTIN BR BRAHMANA])
 Berkas: src/main/resources/com/unpri/charactermanager/view/CharacterView.fxml
@@ -54,12 +43,9 @@ Class: com.unpri.charactermanager.view.CharacterController
 
 | Method                           | Keterangan                                   |
 |----------------------------------|----------------------------------------------|
-| initialize()                     | Isi typeCombo, atur Spinner                  |
+| initialize()                     | Isi typeCombo, atur levelSpinner (1–99), bersihkan pesan|
 | setManager(CharacterManager)     | Dipanggil oleh CharacterManagerApp           |
 | handleSave()                     | Baca input -> Model -> refreshList()         |
 | handleReset()                    | Kosongkan input dan pesan                    |
 | refreshList()                    | Bangun ulang kartu + countLabel + avgLevelLabel |
 
-## 4. Aturan Perubahan
-- Mengubah nama fx:id / method WAJIB lewat PR yang di-approve ketiga anggota.
-- PR yang mengubah kontrak diberi label "contract".

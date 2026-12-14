@@ -62,6 +62,7 @@ View (klik Simpan) -> Controller.handleSave() -> Model.addCharacter()
 ![Aplikasi kosong](image.png)
 ![Aplikasi berisi data](image-1.png)
 ![Pesan error validasi](image-2.png)
+![Scenebuilder](image-3.png)
 
 ## Bukti Model Bersih
 Perintah: grep -rn "javafx\|javax.swing" src/main/java/com/unpri/charactermanager/model
